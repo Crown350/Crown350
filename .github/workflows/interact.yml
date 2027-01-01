@@ -1,0 +1,91 @@
+name: Handle Profile Interactions
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  interact:
+    if: >-
+      startsWith(github.event.issue.title, 'cat:') ||
+      startsWith(github.event.issue.title, 'Cat:') ||
+      startsWith(github.event.issue.title, 'ttt:') ||
+      startsWith(github.event.issue.title, 'Ttt:') ||
+      startsWith(github.event.issue.title, 'guestbook:') ||
+      startsWith(github.event.issue.title, 'Guestbook:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Hydrate dist from existing output branch
+        run: |
+          mkdir -p dist
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git fetch --depth 1 origin output
+            git archive origin/output | tar -x -C dist
+          fi
+
+      - name: Process interaction
+        id: run_cmd
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          OUT=$(python .github/scripts/handle_interaction.py \
+            --state dist/state.json \
+            --out-dir dist \
+            --readme-en README.md \
+            --readme-ru README.ru.md \
+            --reply-and-close)
+          echo "$OUT"
+          if echo "$OUT" | grep -q '^HANDLED=1$'; then
+            echo "handled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "handled=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish updated dist to output branch
+        if: steps.run_cmd.outputs.handled == 'true'
+        run: |
+          TMP_DIR=$(mktemp -d)
+          cp dist/*.svg dist/state.json "$TMP_DIR/"
+          cd "$TMP_DIR"
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "chore: update interactive profile assets"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin output
+
+      - name: Commit Tic-Tac-Toe board update to main
+        if: steps.run_cmd.outputs.handled == 'true'
+        run: |
+          if ! git diff --quiet README.md README.ru.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md README.ru.md
+            git commit -m "chore(ttt): update board"
+            git push origin HEAD:main
+          fi

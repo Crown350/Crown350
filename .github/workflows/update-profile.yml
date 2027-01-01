@@ -10,6 +10,11 @@ on:
     paths:
       - ".github/workflows/update-profile.yml"
       - ".github/scripts/generate_assets.py"
+      - ".github/profile-3d-setting.json"
+
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -27,11 +32,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate stats & language cards
+      - name: Hydrate dist from existing output branch
+        run: |
+          mkdir -p dist
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git fetch --depth 1 origin output
+            git archive origin/output | tar -x -C dist
+          fi
+
+      - name: Generate stats, live telemetry, cat & guestbook SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python .github/scripts/generate_assets.py --stats --out-dir dist --user "${{ github.repository_owner }}"
+          python .github/scripts/generate_assets.py --stats --interactive --decay --state dist/state.json --out-dir dist --user "${{ github.repository_owner }}"
 
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
@@ -43,21 +56,40 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Verify generated SVGs
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-setting.json
+
+      - name: Copy 3D SVGs into dist
         run: |
-          for f in snake-dark.svg snake-light.svg stats-en-dark.svg stats-en-light.svg stats-ru-dark.svg stats-ru-light.svg; do
+          cp profile-3d-contrib/profile-3d-dark.svg dist/profile-3d-dark.svg
+          cp profile-3d-contrib/profile-3d-light.svg dist/profile-3d-light.svg
+
+      - name: Verify generated files
+        run: |
+          for f in \
+            stats-en-dark.svg stats-en-light.svg stats-ru-dark.svg stats-ru-light.svg \
+            live-en-dark.svg live-en-light.svg live-ru-dark.svg live-ru-light.svg \
+            cat-en-dark.svg cat-en-light.svg cat-ru-dark.svg cat-ru-light.svg \
+            guestbook-en-dark.svg guestbook-en-light.svg guestbook-ru-dark.svg guestbook-ru-light.svg \
+            snake-dark.svg snake-light.svg \
+            profile-3d-dark.svg profile-3d-light.svg \
+            state.json; do
             test -s "dist/$f" || { echo "Missing or empty dist/$f"; exit 1; }
           done
 
       - name: Publish dist to orphan output branch
         run: |
           TMP_DIR=$(mktemp -d)
-          cp dist/*.svg "$TMP_DIR/"
+          cp dist/*.svg dist/state.json "$TMP_DIR/"
           cd "$TMP_DIR"
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
-          git commit -m "chore: update profile SVGs"
+          git commit -m "chore: update profile SVGs and state"
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git push --force origin output
