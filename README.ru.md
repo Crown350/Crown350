@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Crown350">
-    <img alt="English" src="https://img.shields.io/badge/EN-English-30363d?style=flat-square&labelColor=161b22" />
-  </a>
+  <a href="https://github.com/Crown350"><img alt="English" src="https://img.shields.io/badge/EN-English-30363d?style=flat-square&labelColor=161b22" /></a>
   <img alt="Русский" src="https://img.shields.io/badge/RU-%D0%B0%D0%BA%D1%82%D0%B8%D0%B2%D0%BD%D0%BE-58a6ff?style=flat-square&labelColor=161b22" />
   <img alt="Просмотры профиля" src="https://komarev.com/ghpvc/?username=Crown350&label=views&color=58a6ff&style=flat-square&abbreviated=false" />
 </p>
@@ -30,9 +28,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=light" />
-    <img alt="Стек" src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=light" />
+    <img alt="Стек" src="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=dark" />
   </picture>
 </p>
 

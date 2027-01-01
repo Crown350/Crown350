@@ -8,9 +8,7 @@
 
 <p align="center">
   <img alt="English" src="https://img.shields.io/badge/EN-active-58a6ff?style=flat-square&labelColor=161b22" />
-  <a href="https://github.com/Crown350/Crown350/blob/main/README.ru.md">
-    <img alt="Русский" src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-30363d?style=flat-square&labelColor=161b22" />
-  </a>
+  <a href="https://github.com/Crown350/Crown350/blob/main/README.ru.md"><img alt="Русский" src="https://img.shields.io/badge/RU-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-30363d?style=flat-square&labelColor=161b22" /></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Crown350&label=views&color=58a6ff&style=flat-square&abbreviated=false" />
 </p>
 
@@ -30,9 +28,9 @@ This is just a personal stash of things I wanted to build, test out, or keep aro
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=light" />
-    <img alt="Tech stack" src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,react,flask,qt,nodejs,sqlite,githubactions&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=light" />
+    <img alt="Tech stack" src="https://skillicons.dev/icons?i=py%2Ccs%2Cdotnet%2Cts%2Cjs%2Creact%2Cflask%2Cqt%2Cnodejs%2Csqlite%2Cgithubactions&perline=11&theme=dark" />
   </picture>
 </p>
 
