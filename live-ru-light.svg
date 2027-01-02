@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="198" viewBox="0 0 840 198" role="img" aria-label="Recent commits and coding rhythm">
+  <rect x="1" y="1" width="838" height="196" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <circle cx="33" cy="28" r="4" fill="#0969da"/>
+  <text x="45" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">git log · последние публичные коммиты</text>
+
+  <text x="28" y="64" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#bf8700">26d50f0</text>
+  <text x="84" y="64" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#0969da">KindergartenH...</text>
+  <text x="202" y="64" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">docs: add GUI screenshots an...</text>
+  <text x="496" y="64" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">Dec 20</text>
+  <text x="28" y="90" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#bf8700">3c0334f</text>
+  <text x="84" y="90" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#0969da">VacationPlanner</text>
+  <text x="202" y="90" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">docs: add Tkinter GUI screen...</text>
+  <text x="496" y="90" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">Dec 20</text>
+  <text x="28" y="116" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#bf8700">05c08b5</text>
+  <text x="84" y="116" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#0969da">StroyMaterial...</text>
+  <text x="202" y="116" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">chore: initial public releas...</text>
+  <text x="496" y="116" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">Dec 20</text>
+  <text x="28" y="142" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#bf8700">373b610</text>
+  <text x="84" y="142" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#0969da">MebelOrg</text>
+  <text x="202" y="142" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">chore: initial public releas...</text>
+  <text x="496" y="142" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">Dec 20</text>
+  <text x="28" y="168" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#bf8700">3c4c2c9</text>
+  <text x="84" y="168" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#0969da">kompas-3d-tut...</text>
+  <text x="202" y="168" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#1f2328">docs: add screenshots and up...</text>
+  <text x="496" y="168" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">Dec 20</text>
+
+  <line x1="514" y1="22" x2="514" y2="176" stroke="#d0d7de" stroke-width="1"/>
+
+  <circle cx="541" cy="28" r="4" fill="#bf8700"/>
+  <text x="553" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#656d76">время коммитов · UTC+3</text>
+
+  <text x="536" y="64" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">00-06</text>
+  <text x="580" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8c959f">ночь</text>
+  <rect x="634" y="56" width="130" height="8" rx="4" fill="#ebedf0"/>
+  <rect x="634" y="56" width="45.2" height="8" rx="4" fill="#0969da"/>
+  <text x="812" y="64" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">26%</text>
+  <text x="536" y="92" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">06-12</text>
+  <text x="580" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8c959f">утро</text>
+  <rect x="634" y="84" width="130" height="8" rx="4" fill="#ebedf0"/>
+  <text x="812" y="92" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">0%</text>
+  <text x="536" y="120" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">12-18</text>
+  <text x="580" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8c959f">день</text>
+  <rect x="634" y="112" width="130" height="8" rx="4" fill="#ebedf0"/>
+  <rect x="634" y="112" width="130.0" height="8" rx="4" fill="#bf8700"/>
+  <text x="812" y="120" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">74%</text>
+  <text x="536" y="148" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">18-24</text>
+  <text x="580" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8c959f">вечер</text>
+  <rect x="634" y="140" width="130" height="8" rx="4" fill="#ebedf0"/>
+  <text x="812" y="148" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#656d76">0%</text>
+
+  <text x="812" y="180" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8c959f">днём и по ночам</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "cat": {
+    "pets": 1,
+    "snacks": 0,
+    "plays": 1,
+    "energy": 72,
+    "mood": "chilling",
+    "last_user": "Crown350",
+    "last_action": "play",
+    "last_updated": "2027-01-01T02:15:53.263452+00:00"
+  },
+  "ttt": {
+    "board": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "status": "playing",
+    "last_move": "",
+    "wins": 0,
+    "losses": 0,
+    "draws": 0
+  },
+  "guestbook": []
+}
